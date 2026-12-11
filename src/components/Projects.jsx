@@ -31,7 +31,7 @@ const PROJECTS = [
   },
   {
     id: "read-it-later",
-    name: "Read It Later",
+    name: "Readstack",
     description:
       "A simple, visual way to save and organize articles you want to read. Built with the MERN stack and works in any modern browser.",
     url: "https://github.com/Mayen007/read-it-later",
